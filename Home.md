@@ -12,8 +12,8 @@ For example, if you named your directory my_wordpress:
 Now, run `docker-compose up -d` from your project directory.
 
 ### Understanding docker-compose.yml structure
-
-
+[image](https://ibb.co/c4U3hq)
+![docker-compose.yml structure](https://ibb.co/c4U3hq)
 # From Wordpress container connect to mysql:
 
 `apt update`
